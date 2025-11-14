@@ -1,0 +1,63 @@
+{
+  "name": "x402-error-handler",
+  "version": "0.1.0",
+  "description": "Production-ready, zero-runtime-dependency TypeScript library that transforms HTTP 402 Payment Required responses into structured, machine-actionable error events",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "size": "size-limit"
+  },
+  "keywords": [
+    "x402",
+    "http-402",
+    "payment-required",
+    "web3",
+    "error-handling",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "author": "x402-error-handler",
+  "license": "MIT",
+  "devDependencies": {
+    "@size-limit/preset-small-lib": "^11.0.2",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "@vitest/coverage-v8": "^1.2.0",
+    "eslint": "^8.56.0",
+    "happy-dom": "^13.0.4",
+    "size-limit": "^11.0.2",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "size-limit": [
+    {
+      "path": "dist/index.js",
+      "limit": "3 KB"
+    }
+  ]
+}
